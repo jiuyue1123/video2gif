@@ -1,0 +1,9 @@
+[package]
+name = "video2gif"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.6.0", features = ["derive"] }
+thiserror = "1"
+indicatif = "0.17"
